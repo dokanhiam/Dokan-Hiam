@@ -1,0 +1,1473 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دكان هيام | للتجميل والعطور والاكسسوارات</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#d81b60', // Rose/Pink for cosmetics theme
+                        secondary: '#fce4ec',
+                        accent: '#ff4081',
+                        whatsapp: '#25D366'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #fafafa;
+        }
+
+        .product-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+
+        .filter-btn.active {
+            background-color: #d81b60;
+            color: white;
+            border-color: #d81b60;
+        }
+
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body class="text-gray-800 antialiased font-cairo">
+
+    <!-- Header / Navbar -->
+    <nav class="bg-white shadow-md fixed w-full z-50 top-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center">
+                    <a href="#" class="flex items-center gap-2">
+                        <i class="fa-solid fa-crown text-primary text-3xl"></i>
+                        <span class="font-bold text-2xl text-primary tracking-wide">دكان هيام</span>
+                    </a>
+                </div>
+                <div class="hidden md:flex space-x-8 space-x-reverse items-center">
+                    <a href="#home" class="text-gray-600 hover:text-primary font-semibold transition">الرئيسية</a>
+                    <a href="#products" class="text-gray-600 hover:text-primary font-semibold transition">منتجاتنا</a>
+                    <a href="#contact" class="text-gray-600 hover:text-primary font-semibold transition">تواصل معنا</a>
+                </div>
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-primary focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 pb-4">
+            <a href="#home" class="block px-4 py-2 text-gray-600 hover:bg-secondary hover:text-primary">الرئيسية</a>
+            <a href="#products" class="block px-4 py-2 text-gray-600 hover:bg-secondary hover:text-primary">منتجاتنا</a>
+            <a href="#contact" class="block px-4 py-2 text-gray-600 hover:bg-secondary hover:text-primary">تواصل
+                معنا</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-24 pb-12 md:pt-32 md:pb-24 bg-secondary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col-reverse md:flex-row items-center gap-10">
+            <div class="w-full md:w-1/2 text-center md:text-right">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight mb-4">
+                    أبرزي جمالكِ مع <span class="text-primary">دكان هيام</span>
+                </h1>
+                <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                    نقدم لكِ تشكيلة راقية ومميزة من أفضل مستحضرات التجميل، العطور الفاخرة، والاكسسوارات الأنيقة التي
+                    تناسب ذوقك الرفيع.
+                </p>
+                <a href="#products"
+                    class="inline-block bg-primary text-white font-bold py-3 px-8 rounded-full shadow-lg hover:bg-accent transition duration-300 transform hover:-translate-y-1">
+                    تسوقي الآن
+                </a>
+            </div>
+            <div class="w-full md:w-1/2">
+                <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                    alt="مستحضرات تجميل"
+                    class="rounded-2xl shadow-2xl w-full h-auto object-cover border-4 border-white">
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">تشكيلتنا المميزة</h2>
+                <div class="h-1 w-24 bg-primary mx-auto rounded-full"></div>
+                
+                    <!-- === كود البحث انسخه من هنا === -->
+                    <div class="max-w-md mx-auto relative mb-8">
+                        <input type="text" id="search-input" placeholder="ابحثي عن منتج (مثال: عطر، روج...)"
+                            class="w-full pr-12 pl-4 py-3 rounded-full border-2 border-gray-200 focus:border-primary focus:outline-none transition shadow-sm text-gray-700 placeholder-gray-400">
+                        <div class="absolute right-4 top-3.5 text-gray-400">
+                            <i class="fa-solid fa-magnifying-glass text-xl"></i>
+                        </div>
+                    </div>
+                    <!-- === نهاية كود البحث === -->
+
+                </div>
+            </div>
+
+            <!-- Category Filters -->
+            <div class="flex flex-wrap justify-center gap-3 mb-10" id="filter-container">
+                <button
+                    class="filter-btn active px-6 py-2 rounded-full border-2 border-gray-200 text-gray-600 font-semibold hover:border-primary transition"
+                    data-filter="all">الكل</button>
+                <button
+                    class="filter-btn px-6 py-2 rounded-full border-2 border-gray-200 text-gray-600 font-semibold hover:border-primary transition"
+                    data-filter="cosmetics">مستحضرات تجميل</button>
+                <button
+                    class="filter-btn px-6 py-2 rounded-full border-2 border-gray-200 text-gray-600 font-semibold hover:border-primary transition"
+                    data-filter="perfumes">عطور</button>
+                <button
+                    class="filter-btn px-6 py-2 rounded-full border-2 border-gray-200 text-gray-600 font-semibold hover:border-primary transition"
+                    data-filter="accessories">اكسسوارات</button>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8" id="products-grid">
+                <!-- Products will be injected here via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-12 bg-secondary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="p-6 bg-white rounded-xl shadow-sm">
+                    <div
+                        class="w-16 h-16 bg-pink-100 text-primary rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
+                        <i class="fa-solid fa-gem"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">جودة عالية</h3>
+                    <p class="text-gray-600">نضمن لكِ منتجات أصلية وعالية الجودة.</p>
+                </div>
+                <div class="p-6 bg-white rounded-xl shadow-sm">
+                    <div
+                        class="w-16 h-16 bg-pink-100 text-primary rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
+                        <i class="fa-solid fa-truck-fast"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">توصيل سريع</h3>
+                    <p class="text-gray-600">نوصل طلبك لباب البيت في أسرع وقت.</p>
+                </div>
+                <div class="p-6 bg-white rounded-xl shadow-sm">
+                    <div
+                        class="w-16 h-16 bg-pink-100 text-primary rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">خدمة عملاء</h3>
+                    <p class="text-gray-600">متواجدون دائماً للرد على استفساراتك.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center md:items-start gap-8">
+                <!-- Brand -->
+                <div class="text-center md:text-right">
+                    <div class="flex items-center justify-center md:justify-start gap-2 mb-4">
+                        <i class="fa-solid fa-crown text-primary text-3xl"></i>
+                        <span class="font-bold text-2xl tracking-wide">دكان هيام</span>
+                    </div>
+                    <p class="text-gray-400 max-w-sm">
+                        وجهتك الأولى لكل ما يخص جمالك وأناقتك. تسوقي أحدث العطور والاكسسوارات ومستحضرات التجميل.
+                    </p>
+                </div>
+
+                <!-- Contact -->
+                <div class="text-center md:text-right">
+                    <h4 class="text-xl font-bold mb-4 border-b-2 border-primary inline-block pb-1">تواصل معنا</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <!-- يمكنك تعديل الرقم هنا -->
+                        <li><i class="fa-brands fa-whatsapp text-whatsapp ml-2 text-xl"></i> +20 1289864742</li>
+                        <li><i class="fa-regular fa-envelope ml-2 text-xl"></i> info@dokkanhayam.com</li>
+                        <li><i class="fa-solid fa-location-dot ml-2 text-xl"></i> الاسكندرية، مصر</li>
+                    </ul>
+                </div>
+
+                <!-- Social -->
+                <div class="text-center md:text-right">
+                    <h4 class="text-xl font-bold mb-4 border-b-2 border-primary inline-block pb-1">تابعينا</h4>
+                    <div class="flex gap-4 justify-center md:justify-start">
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition"><i
+                                class="fa-brands fa-instagram text-xl"></i></a>
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition"><i
+                                class="fa-brands fa-facebook-f text-xl"></i></a>
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition"><i
+                                class="fa-brands fa-tiktok text-xl"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 mt-10 pt-6 text-center text-gray-500 text-sm">
+                &copy; 2026 دكان هيام. جميع الحقوق محفوظة.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Application Logic -->
+    <script>
+        // رقم الواتساب الخاص بالمتجر (يرجى تغييره للرقم الفعلي مع كود الدولة وبدون أصفار أو +)
+        // مثال لمصر: 201xxxxxxxxx
+        const STORE_WHATSAPP_NUMBER = "201289864742";
+
+        // Product Database (Mock Data)
+        const products = [
+            // مستحضرات التجميل
+            {
+                id: 'C001',
+                name: 'روج مايت سينما الدبل',
+                category: 'cosmetics',
+                price: '65',
+                currency: 'ج.م',
+                image: 'Images/روج مايت سينما دبل.jpg',
+                description: 'درجاته كلها تحفه وطبعا الاهتمام بالتفاصيل ف حته تانيه'
+            },
+          //  {
+              //  id: 'C002',
+              //  name: 'ليب جلوس هوكسا ',
+               // category: 'cosmetics',
+              //  price: '35',
+              //  currency: 'ج.م',
+              //  image: 'Images/ليب جلوس هوكسا بيوتي.jpeg',
+              //  description: 'بيديكي لمسة جل خفيفة ولمعة ناعمة جذابة لمعة طبيعية تكمل جمال شفايفك'
+           // },
+            {
+                id: 'C003',
+                name: 'ليب جلوس plump',
+                category: 'cosmetics',
+                price: '35',
+                currency: 'ج.م',
+                image: 'Images/ليب جلوس plump.jpeg',
+                description: 'ملمع كيس بيوتي برائحة الفواكه '
+            },
+           // {
+            //    id: 'C004',
+            //    name: 'ليب جلوس شيجلام',
+            //    category: 'cosmetics',
+            //    price: '25',
+             //   currency: 'ج.م',
+              //  image: 'Images/ملمع شفاه شيجلام.jpeg',
+                //description: 'ليب جلوس شجلام✨ هو سحري عشان بيتغير مع درجة حرارة الجسم'
+          //  },
+            {
+                id: 'C005',
+                name: 'مورد خدود لاروج',
+                category: 'cosmetics',
+                price: '15',
+                currency: 'ج.م',
+                image: 'Images/مورد خدود لاروج.jpeg',
+                description: 'درجاته كلها تحفه وطبعا الاهتمام بالتفاصيل ف حته تانيه'
+            },
+            {
+                id: 'C006',
+                name: 'ملمع شفايف شيجلام',
+                category: 'cosmetics',
+                price: '25',
+                currency: 'ج.م',
+                image: 'Images/ملمع شفايف شيجلام.jpg',
+                description: 'بيخلي شكل الشفايف جذاب جدا جدااا وبيرطب الشفايف اووووي ومبينشفهاش'
+            },
+           // {
+              //  id: 'C007',
+             //   name: 'طقم فرش شي ان 8*1  ',
+               // category: 'cosmetics',
+           //  price: '25',
+              //  currency: 'ج.م',
+              //  image: 'Images/طقم فرش شي ان 81.jpeg',
+              //  description: 'طقم فرش فرش شي أن 8*1 بحجم صغير للشنطة بجراب جلد وشعر طبيعي بخامة وسعر بووووم'
+          //  },
+            {
+                id: 'C008',
+                name: 'كحل بنجور',
+                category: 'cosmetics',
+                price: '15',
+                currency: 'ج.م',
+                image: 'Images/كحل بنجور.jpeg',
+                description: 'قلم كحل ماتيك جامد جدا  وكمان ينفع الحواجب طري جدا وناعم جدا بجد جميييييل يوجد منه اسود والوان '
+            },
+            {
+                id: 'C009',
+                name: 'كحل روز جولد اوريجينال  ',
+                category: 'cosmetics',
+                price: '50',
+                currency: 'ج.م',
+                image: 'Images/كحل روز جولد اوريجينال.jpeg',
+                description: 'قلم ثابت و لا يسيح و لا يتأثر بالحرارة و الجو  و المـاء'
+            },
+            {
+                id: 'C010',
+                name: ' كحل الوان كيكو',
+                category: 'cosmetics',
+                price: '15',
+                currency: 'ج.م',
+                image: 'Images/قلم كحل الوان كيكو.jpeg',
+                description: 'انعم واطري واثبت كحل ع الاطلاق بيجري كده ف العين وهمي بجد'
+            },
+            {
+                id: 'C011',
+                name: ' قلم كحل فلومار',
+                category: 'cosmetics',
+                price: '10',
+                currency: 'ج.م',
+                image: 'Images/قلم كحل فلومار اسود.jpeg',
+                description: 'كحل فلومار اسود فحمي تقيييييييل ثابت جدا وفحمي مش بيسيح ولا بيهبب وكمان ايه طري جدااا عالعين  '
+            },
+            {
+                id: 'C012',
+                name: ' ايلاينر جوش',
+                category: 'cosmetics',
+                price: '20',
+                currency: 'ج.م',
+                image: 'Images/ايلاينر جوش.jpeg',
+                description: 'ايلاينر جوش ثابت  مبیسحش بسهوله وتر بروف هترسموا بیه ایلاینر بکل سهوله سواده قوی جدا مش بیهبب ولا بیقشر تماما  '
+            },
+          //  {
+            //    id: 'C013',
+             //   name: ' ايلاينر الألماسة',
+             //   category: 'cosmetics',
+             //   price: '55',
+             //   currency: 'ج.م',
+            //    image: 'Images/ايلاينر الماسة.jpeg',
+             //   description: 'قلم بشكل ماسي يخطف الأنظار، وتركيبة قوية تخلي رسمتك ثابتة طول اليوم!   '
+          //  },
+           // {
+             //   id: 'C014',
+             //   name: ' كونسيلر ساندرا كريمي',
+               // category: 'cosmetics',
+            //    price: '55',
+          //      currency: 'ج.م',
+              //  image: 'Images/كونسيلر ساندرا.jpeg',
+           //     description: 'كونسيلر تركيبة خفيفة تمنحك الاشراق وبشرة ناعمة ومتألقة بدون أن تجف ثابت جدا  لمسة ناعمة وغير لامع لبشرة مثالية   '
+          //  },
+            {
+                id: 'C013',
+                name: ' بلاشر ساندرا كريمي ',
+                category: 'cosmetics',
+                price: '55',
+                currency: 'ج.م',
+                image: 'Images/بلاشر ساندرا سائل.jpeg',
+                description: 'كريمي وثاااااابت جدا جدا ال 24 ساعة مبيتحركش من ع وشي بجد 🧡الماتريال والبيجمنت بتوعه حلوين اوي اوي درجاته كلها تحفةةةة مابين الخوخي والنود و البينك   '
+            },
+             {
+                id: 'C013',
+                name: ' بلاشر جولد بيوتي ',
+                category: 'cosmetics',
+                price: '70',
+                currency: 'ج.م',
+                image: 'Images/بلاشر جيلي.jpg',
+                description: 'تنت جيلى للخدود و الشفايف رهيييييب 🙈 كيوووووت أووووى وثباته يجنننن لساعات غير درجاته اللى تهبل و سعره على قد الإيد   '
+            },
+            {
+                id: 'C015',
+                name: ' كونسيلر B 2 B',
+                category: 'cosmetics',
+                price: '50',
+                currency: 'ج.م',
+                image: 'Images/كونسيلر B 2 B.jpeg',
+                description: 'نقدم لكم كونسيلر خافي العيوب 2 في 1 كريم اساس فول كافر من b.two.b  🥰 لإطلالة رائعة الجمال    '
+            },
+            {
+                id: 'C016',
+                name: ' ماسكارا فلامنجو ',
+                category: 'cosmetics',
+                price: '75',
+                currency: 'ج.م',
+                image: 'Images/ماسكارا البجعة.jpeg',
+                description: ' مسكرا مايت سينما🙀 احلي ماسكرا من مايت سينما💥 طوووول وكثافه اكنك مركبه رمووووووش🥰 الماسكرا دي بتدي فوليوم قوي للرموش ف هتغنيكي عن انك تلزقي رموش 😊 و سوادها فحمي قاااااتم 😌 ثباتها طول اليوم و وتر برووف كمان مش هتتأثر بالمية و لا بالعياط 😂 '
+            },
+            {
+                id: 'C017',
+                name: ' مسكرا حواجب M.N',
+                category: 'cosmetics',
+                price: '40',
+                currency: 'ج.م',
+                image: 'Images/مسكرا حواجب MN.jpeg',
+                description: 'ثابتة جداااا وكمان ووتربروف بتقل الحواجب وفى نفس الوقت بتديكى لوك طبيعى   '
+            },
+            {
+                id: 'C018',
+                name: '  مسكرا الترا بلاك',
+                category: 'cosmetics',
+                price: '85',
+                currency: 'ج.م',
+                image: 'Images/مسكرا مايت سينما الترا بلاك.jpeg',
+                description: 'ماسكرا مايت سينما اللي مهما هتكلم عنها مش هوفيها حقهااا تكثيف وتطويل وسوااد فحمي حرفيا مسكره ولا كلمه تتقال عليها وعن تجربتي الشخصيه وتجربه بناات كتير ‌⁩  '
+            },
+            {
+                id: 'C019',
+                name: ' مسكرا مايت سينما 5 ستار',
+                category: 'cosmetics',
+                price: '85',
+                currency: 'ج.م',
+                image: 'Images/مسكرا 5 ستار.jpeg',
+                description: 'مسكرا 5 ستار هي ماسكارا عالية الجودة توفر إطالة واضحة للرموش، كثافة ملحوظة، ومقاومة للماء، وتعد جزءًا من طقم يحتوي أيضًا على قلم ديبلاينر لتكامل المكياج بشكل احترافي   '
+            },
+            {
+                id: 'C020',
+                name: ' ماسكارا ايسنس الفوشيا',
+                category: 'cosmetics',
+                price: '35',
+                currency: 'ج.م',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcQ8OYO7Mgl32q1pv5Q7x2xCIPUMOONDpJbA&s',
+                description: 'اختيار مثالي لإطلالة عيون جذابة تعطي طول وكثافة كرموش صناعيه  '
+            },
+            {
+                id: 'C021',
+                name: ' مسكرا زرقا Kiss Beauty',
+                category: 'cosmetics',
+                price: '45',
+                currency: 'ج.م',
+                image: 'Images/مسكرا زرقا.jpeg',
+                description: 'تتميز بلونها الأزرق الواضح وتركيبتها التي تمنح الرموش كثافة وطولاً ملحوظاً  '
+            },
+            {
+                id: 'C022',
+                name: ' مصحح حواجب شيجلام',
+                category: 'cosmetics',
+                price: '35',
+                currency: 'ج.م',
+                image: 'Images/مصحح حواجب شيجلام .jpeg',
+                description: 'افضل مصحح الحواجب بيرسم الحاجب شعرايه شعرايه معاه فرشه للرسم والدمج بيديكي لوك طبيعي وخفيف ع الحاجب بتتحكمي انتي فيه  '
+            },
+            {
+                id: 'C023',
+                name: 'ايشادو  روبي روز',
+                category: 'cosmetics',
+                price: '50',
+                currency: 'ج.م',
+                image: 'Images/ايشادو مسطرة.jpeg',
+                description: 'ايشادو روبي روز الشكل الجديد 12 لون احسن من بعض  حجمها الصغير اللي ممكن يكون معاكي في شنطتك احلي ايشادو ده ولا ايه   '
+            },
+            {
+                id: 'C024',
+                name: ' قلم حواجب MN بفرشة بني',
+                category: 'cosmetics',
+                price: '20',
+                currency: 'ج.م',
+                image: 'Images/قلم حواجب MN.jpeg',
+                description: 'سهل جدا فى الاستخدام ومش بيوقع الحاجب زى ما الناس عندها المفهوم الخطأ ده و كمان بيعطى للحاجب لوك طبيعى اوى ومعاه مشط صغير تسرحى بيه شعر حاجبك قبل الاستخدام '
+            },
+            {
+                id: 'C025',
+                name: ' روج خشب فلومار ببراية',
+                category: 'cosmetics',
+                price: '15',
+                currency: 'ج.م',
+                image: 'Images/روج خشب فلومار ببراية.jpeg',
+                description: 'تتميز بلونها الأزرق الواضح وتركيبتها التي تمنح الرموش كثافة وكتر روج خشب البنات عجبهم و كمان درجاته كتيرررررررر اوي والدرجات العملية معاكي روج فلومار خشب ماتريال مطفي ثابت معاكي جداااا ❤️  '
+            },
+            {
+                id: 'C026',
+                name: ' روج مايت سينما ميني الكبسولة',
+                category: 'cosmetics',
+                price: '25',
+                currency: 'ج.م',
+                image: 'Images/روج ستيك ميني.jpeg',
+                description: 'روج ستيك مينى ١٢ درجه خطيره روج مينى مايت سينما الكبسوله الجديد 😍✨✨✨بألوان حكاية ❤️❤️ثابت جدا  وماط 🌟 نااااااعم💕💕كل الدرجات فيه '
+            },
+            {
+                id: 'C027',
+                name: ' تاناكو ليب بالم',
+                category: 'cosmetics',
+                price: '20',
+                currency: 'ج.م',
+                image: 'Images/Tanako lip palm.jpeg',
+                description: 'مرطب شفايف الالوفيرا الأصلي مكون من فيتامينات الحلو فيه انو بيعطي ترطيب قوي جدا مش هتاحتاجي تعملي اي أسكرابلانه بيساعد علي نعومه الشفايف وحمايتها من التشققات '
+            },
+
+            {
+                id: 'C028',
+                name: ' اكلادور فلومار',
+                category: 'cosmetics',
+                price: '15',
+                currency: 'ج.م',
+                image: 'Images/اكلادور فلومار.jpg',
+                description: 'اكلادور فلوماًر الجامد كل الدرجات احلي من بعض بجد اجمل اكلادور هتشوفوه 💅🏻💅🏻 مونكير فلومار حلو اوى وثابت والوانه تحفة وصل الوان المختلفة  '
+            },
+           // {
+             //   id: 'C029',
+             //   name: ' كريم اساس مايت سينما 3*1 ',
+             //   category: 'cosmetics',
+             //   price: '120',
+             //   currency: 'ج.م',
+             //   image: 'Images/كريم اساس مايت سينما 3 1.jpg',
+             //   description: 'فاونديشن وصن بلوك وخلاصة فتامين سي مع بعض 3*1 كريم اساس BB مايت سينما الجديد يحتوي علي صن بلوك واقي للشمس  '
+            //},
+            {
+                id: 'C030',
+                name: ' فاونديشن روز جولد',
+                category: 'cosmetics',
+                price: '110',
+                currency: 'ج.م',
+                image: 'Images/فاونديشن روز جولد.jpeg',
+                description: 'روز جولد عملتلك كريم اساس بيحسن من ملمس البشره  لوك طبيعي طبيعي جداا  ساحر وناعم جدااا '
+            },
+            {
+                id: 'C031',
+                name: ' كريم اساس BB',
+                category: 'cosmetics',
+                price: '105',
+                currency: 'ج.م',
+                image: 'Images/كريم اساس.jpeg',
+                description: 'ثابت 24 ساعة ضدد الماء  تغطية عالية خافى العيوب  مش بس كدا هو مش كريم اساس بس لا هو كمان فيه برايمر علشان يقفل المسام ويقلل إفراز الدهون  كمان فيه واقى شمس علشان يحمى بشرتك من اشعة  الشمس المضرة ومن الاسمرار. '
+            },
+            {
+                id: 'C032',
+                name: ' كريم ديسار تفتيح للهالات تحت العين',
+                category: 'cosmetics',
+                price: '50',
+                currency: 'ج.م',
+                image: 'Images/Disar Cream.jpeg',
+                description: 'الكريم دة فعلا طفرة فى عالم الميكب والتجميل ، رهيب بجد وبيدي ملمس ناعمديزار عملتلك كريم (ترطيب و تفتيح) فيتامين سي و الهيالورنيك🍋🍊 كريم ترطبي بيه حوالين عينك كلنا عارفين أن فيتامين سي هو ثورة فى علاج نتايجه في النضارة و التفتيح😌! للبشرة وغني ب فيتامين c 😍 فيتامين النضاااااارة ❤️ '
+            },
+            {
+                id: 'C033',
+                name: ' كريم ديزار فيتامين سي 🧡',
+                category: 'cosmetics',
+                price: '100',
+                currency: 'ج.م',
+                image: 'Images/كريم ديزار فيتامين سي.jpeg',
+                description: 'كريم ديزار فيتامين سي 🧡 بديل فاونديشن طبيعي 🧡 بيدي لوك جميل جدا وبيخلي البشرة شكلها طبيعي أوي 🧡 بيرطب 🧡☺️ فيه نسبة حماية من الشمس ☺️🧡  بيدي نضارة للبشره مناسب لجميع أنواع البشرة 🧡🧡'
+            },
+            {
+                id: 'C034',
+                name: ' سيرم ديزار فيتامين سي 🧡',
+                category: 'cosmetics',
+                price: '45',
+                currency: 'ج.م',
+                image: 'Images/سيرم ديزار فيتامين سي 🧡.jpeg',
+                description: 'يحتوي على افضل تركيز لفيتامين سي مع احماض الهيالورونيك التي تساعد بشرتك على اكتساب الصفاء الخالص والنقاء الشفاف  يحارب التصبغات الجلدية والرؤوس السوداء والتجاعيد  يحفز انتاج الكولاجين  يعطي اشراقه ونضاره ولمعان للبشرة  يحسن من ملمس ونعومه البشرة'
+            },
+            {
+                id: 'C035',
+                name: ' كريم هيداواي لترطيب البشرة',
+                category: 'cosmetics',
+                price: '25',
+                currency: 'ج.م',
+                image: 'Images/هيداواي.jpeg',
+                description: 'كريم مرطب ومغذي للبشرة والجسم ترطيب عالي  يمنح بشرتك تغذية يحافظ علي العناصر المرطبة يستخدم لعلاج الجفاف وتشقيقات الجلد سريع الامتصاص مناسب لكل أنواع البشرة'
+            },
+            {
+                id: 'C036',
+                name: ' برايمر بيبي سكين ',
+                category: 'cosmetics',
+                price: '15',
+                currency: 'ج.م',
+                image: 'Images/برايمر بيبي سكين.jpeg',
+                description: '   يستخدم لتهيئة البشرة قبل المكياج وخصوصا الدهنية ومكون من مادة شفافه ، وظيفته يموه او يخفي المسام، وفعلا يموهها يعمل على تقليل حجم المسام بشكل ملحوظ ويخفي العيوب والخطوط الدقيقة ليترك بشرتك محملية ناعمة كبشرة الاطفال   '
+            },
+            {
+                id: 'C037',
+                name: ' كريم فير اند لافلي',
+                category: 'cosmetics',
+                price: '20',
+                currency: 'ج.م',
+                image: 'Images/فيراندلافلي.jpeg',
+                description: 'لتفتيح البشرة وترطيبها وحمايتها من أشعة الشمس الضارة. يُستخدم على نطاق واسع لتحسين مظهر البشرة ومعالجة مشكلات مثل التصبغات والبقع الداكنة. يحتوي الكريم على مزيج من المكونات النشطة التي تعمل معاً لتعزيز صحة البشرة '
+            },               
+     
+            {
+                id: 'C039',
+                name: '   حنة جوليشا  ',
+                category: 'cosmetics',
+                price: '35',
+                currency: 'ج.م',
+                image: 'Images/حنة جوليشا.jpeg',
+                description: 'اغلي وافضل حنة رسم علي الاطلاق هي حنة جلوشيا الاوريجينال جاهزة ع الاستخدام ف قرطاس وتقدري تعملي اي رسمة وتفنني بالحنة باللون اللي يعجبك وهتنبهري بالنتيجة حنة جوليشا الهندية للأظافر والجسم'
+            },
+            {
+                id: 'C040',
+                name: ' فحنة جوليشا انبوبة ',
+                category: 'cosmetics',
+                price: '25',
+                currency: 'ج.م',
+                image: 'Images/حنة جوليشا انبوبة.jpeg',
+                description: 'للرسم على الجسم والايدى والارجل..ارسمي ودلعي نفسك ف بيتك حتعملي كل اشكال التاتو اللي تحبيه بالحنة.. مش حتحتاجي حد بروفشنال يعملهولك تقدري تعمليه بنفسك في البيت انبوبه حنه جاهز للرسم لعمل أحلا تاتو'
+            },
+            {
+                id: 'C041',
+                name: '  حنة شعر فاتيكا ',
+                category: 'cosmetics',
+                price: '35',
+                currency: 'ج.م',
+                image: 'Images/حنة فاتيكا.jpeg',
+                description: 'حنه فاتيكا الحل الطبيعي اللي شعرك هيحبه 💚 لون طبيعي غني وثابت وتغطية فعالة للشعر الأبيض و خالية من الأمونيا و مغذية للشعر و بتدي لمعان ونعومة واضحة'
+            },
+            {
+                id: 'C042',
+                name: ' حمام كريم فاتيكا  ',
+                category: 'cosmetics',
+                price: '10',
+                currency: 'ج.م',
+                image: 'Images/حمام كريم فاتيكا.jpeg',
+                description: 'يوفر تغذية مكثفة بفضل مكوناته الطبيعية، مما يساعد على تقوية الشعر وحمايته من التلف. يمنح ترطيبًا عميقًا ليجعل الشعر أكثر نعومة ولمعانًا. يأتي في أكياس عملية مناسبة للاستخدام أثناء السفر '
+            },
+            {
+                id: 'C043',
+                name: ' بودرة رويال لتفتيح الشعر ',
+                category: 'cosmetics',
+                price: '30',
+                currency: 'ج.م',
+                image: 'Images/بودرة رويال تفتيح شعر.jpeg',
+                description: 'الحل الأمثل لتحقيق إطلالة أحلامك! تتميز بتركيبة فريدة تعمل على تفتيح الشعر بفعالية مع الحفاظ على صحته ولمعانه.'
+            },
+            {
+                id: 'C044',
+                name: ' سيرم هيردو',
+                category: 'cosmetics',
+                price: '50',
+                currency: 'ج.م',
+                image: 'Images/سيرم هيردو.jpeg',
+                description: 'سيرم زيت بتركيبة فريدة من الزيوت الطبيعية المختارة بعنايه فائقة لتغذية بوصيلات الشعر بالمكونات اﻷساسيه للحصول على شعر صحى وقوى ولامع ♥️'
+            },
+            {
+                id: 'C045',
+                name: ' زيت فيانسيه   ',
+                category: 'cosmetics',
+                price: '35',
+                currency: 'ج.م',
+                image: 'Images/زيت فيانسيه.jpeg',
+                description: 'زيت شعر فانسيه  المكون من ٧ زيوت واعشاب طبيعيه  يعمل على منع تساقط الشعر ومنع تقصفه ويمنحه النعومة واللمعان'
+            },
+             {
+                id: 'C048',
+                name: '  خلطة الحرير الهندية',
+                category: 'cosmetics',
+                price: '45',
+                currency: 'ج.م',
+                image: 'Images/خلطة الحرير .jpeg',
+                description: 'الخلطة دي معالج للشعر كمان وريحه كمان تحفه  مافيش كمياويات منتج طبيعي  وعن تجربه وتحدي خلطة الحرير الهندية الثقه والجمال عنوانك بالكولاجين الخلطة دى وهم وابهرت كل اللى جربها معانا من اول '
+            },
+            {
+                id: 'C046',
+                name: '  قرمز لاروج ',
+                category: 'cosmetics',
+                price: '35',
+                currency: 'ج.م',
+                image: 'Images/القرمز.jpeg',
+                description: 'الناس اللي بتحب الصبغه و تغير لون شعرها معظم الوقت وحابين حاجه يستخدموها من غير ضرر علي الشعر خالص دلوقتي انا جبتلكم احسن انواع الصبغه  و مش بس كدا كمان هتديكي نعومه وبتطري الشعر جدا'
+            },
+            {
+                id: 'C047',
+                name: ' حبر التاتو',
+                category: 'cosmetics',
+                price: '20',
+                currency: 'ج.م',
+                image: 'Images/حبر تاتو جديد.jpeg',
+                description: 'حبر تاتو أصلي – لون أسود سن رفيع جدًا تقدري ترسمي بيه لوحدك بكل سهولة بيثبت من أسبوع لـ 15 يوم العبوة تكفيك لفترة طويلة جدًا خامة ممتازة – أعلى جودة في السوق آمن على البشرة ومفيش منه أي ضرر'
+            },
+            {
+                id: 'C048',
+                name: '  رسومات حنة ',
+                category: 'cosmetics',
+                price: '15',
+                currency: 'ج.م',
+                image: 'Images/رسومات للحنة حجم كبير.jpeg',
+                description: 'رسومات باشكال تحفة جداااا😍😍🥰 كل الاشكال احلي من بعض 😉 متاح حجم صغير وكبير'
+            },
+            {
+                id: 'C049',
+                name: ' تاتو حلال ',
+                category: 'cosmetics',
+                price: '20',
+                currency: 'ج.م',
+                image: 'Images/تاتو.jpeg',
+                description: ' تاتو مختلف وحكاية بجد😍 سهل الاستخدام بيتحط ع الايد بتمشى عليه بكارت أو ظفرك يدي لون فضي خفيف الأول اللون يتقل تدريجي لحد ما يطلع مظبوط  النتيجة النهائية بتظهر خلال 24 ساعة  ثابت على الجسم لمده شهر '
+            },
+            {
+                id: 'C050',
+                name: ' تاتو سحري جديد',
+                category: 'cosmetics',
+                price: '20',
+                currency: 'ج.م',
+                image: 'Images/تاتة سحري.jpeg',
+                description: 'التاتو السحري الجديد 🙈بيظهر تدريجاً بعد اللزق😉تاتو حلال ثابت معاكي من 15 يوم ل 20يوم🔥شكله طبيعي جدا في الاستخدام ❤️'
+            },
+            {
+                id: 'C051',
+                name: ' غسول شيجلام ',
+                category: 'cosmetics',
+                price: '50',
+                currency: 'ج.م',
+                image: 'Images/غسول شيجلام.jpeg',
+                description: 'الغسول الفوم بيجي في زجاجة مرفقة بفرشاة سيليكون لتدليك البشرة وتوزيع الغسول بسهولة وفعالية الفوم ناعم جدًا، يوصل لكل طبقات البشرة وينضفها بعمق بدون ما ينشف الوش مناسب لكل أنواع البشرة، وريحته تحفة! كمان تقدري تستخدميه لإزالة الميكب، وفعلاً هتبهري بالنتيجة!'
+            },
+            {
+                id: 'C052',
+                name: ' ماء ورد كيتي ',
+                category: 'cosmetics',
+                price: '20',
+                currency: 'ج.م',
+                image: 'Images/ماء ورد كيتي.jpeg',
+                description: 'انسي أي تونر جربتيه قبل كده ده أقوى ماء ورد وتونر في نفس الوقت! مليان فيتامينات ومعادن تغذي بشرتك وتخليها تشكر فيكي كل يوم'
+            },
+            {
+                id: 'C053',
+                name: ' غسول بكيني فوم تشيز كيك ',
+                category: 'cosmetics',
+                price: '60',
+                currency: 'ج.م',
+                image: 'Images/غسول بكيني فوم.jpeg',
+                description: 'ترطيب عالي جدااا + يغذي الجلد + يحسن شكله بشكل ملحووظ خصوصاً لو في بقع او بثور او حبوب هيخلصك منها ♥️ريحته خطيييره ونتيجه خطيره للمنطقه الحساسه وآمن 100%”'
+            },
+            {
+                id: 'C054',
+                name: ' غسول كابلز فوم',
+                category: 'cosmetics',
+                price: '70',
+                currency: 'ج.م',
+                image: 'Images/غسول كابلز.jpeg',
+                description: 'غسول الكابلز ده للناس الي بتشتكي من الالتهابات والافرازات والريحه الكريهه وحتي الي معندوش مشاكل يحافظ علي صحته وعلي مكان ده يكون نضيف دائما كمان الناس الي عندها اسمرار في الفخذين والبكيني الغسول بيفتح جدا المنطقه وبيقشر للمكان مع الاستخدام بتلاقي اختلاف في درجه لون البكيني ريحته تحفه جدا وثباته كتير بتخلي البكيني ريحته طول اليوم حلوه والمتجوزين محتاجين ده جدا ❤️'
+            },
+            {
+                id: 'C055',
+                name: ' غسول ديسار',
+                category: 'cosmetics',
+                price: '50',
+                currency: 'ج.م',
+                image: 'Images/غسول ديسار.jpeg',
+                description: 'الغسول بيوصلك معاه فرشاه كمان هو غسول فووم ف نقطة واحدة بتعمل فوم رهيب موفر اوووى تفتييييح الوجة رقم وااحد بجددد ف التفتيح  منقذذذذ جدااااا للعرااايس اللي عاوزين حل سريييييع ومن الاخر وطبعا حل يكون علاجى مش تجميلى'
+            },
+            {
+                id: 'C056',
+                name: ' لوشن انشانتر ',
+                category: 'cosmetics',
+                price: '45',
+                currency: 'ج.م',
+                image: 'Images/لوشن انشانتر.jpeg',
+                description: 'لوشن انشانتر مضاف عليه صبار وذبده الزيتون قوامه خفيف يعنى بيبقى سهل توزعيه على جسمك 👌 بيرطب الجسم وبيخليه ناعم خاااالص و النعومه دى بتفضل لوقت طوويل ☺️'
+            },
+            {
+                id: 'C057',
+                name: 'لوشن ماركات ',
+                category: 'cosmetics',
+                price: '35',
+                currency: 'ج.م',
+                image: 'Images/لوشن ماركات .jpeg',
+                description: 'مينفعش ميبقاش عند العرايس اي حد بيشمك بيبقي عاوز ياكلك 😂♥️ حته صغيره منه بتفرد جامد اويكمان برطب بيه كف ايدي نفسه بعد المواعين بيرطبها ويخليها ناعمه وبتلمع دا غير انه بجد مش بيسيب اي ملمس اطلاقا وريحته بجد هتحسي انه عايز يتاكل'
+            },
+            {
+                id: 'C058',
+                name: ' زيت مساج فيكتوريا سيكريت  ',
+                category: 'cosmetics',
+                price: '50',
+                currency: 'ج.م',
+                image: 'Images/زيت مساج.jpeg',
+                description: 'زيت المساج والاسترخاء و تغيير الروتين 💞💞💯💯💯لزوم الدلع والروقااان🙈🙈زيت_المساج_الساخن_والبارد🔥🔥🔥🔥🔥☔☔☔💃💃💃 تمتعي بالاسترخاء مع زيت مساج  دا لازم يكون عندك ياعروووسة '
+            },
+            {
+                id: 'C059',
+                name: '  سويت حرير   ',
+                category: 'cosmetics',
+                price: '20',
+                currency: 'ج.م',
+                image: 'Images/سويت حرير.jpeg',
+                description: 'سويت حرير الاصلي  بدون الم  حرير فعلا في ملمسها  مكوناتها طبيعيه  بتشيل الطبقه الاولي من الجلد عشان تجدد وتنضف  بتشيل الشعرايه من جذرها وبالتالي هيقلل ظهورها بشكل سريع '
+            },
+            {
+                id: 'C060',
+                name: '  "سويت الاميرات "الدلكة السوداني  ',
+                category: 'cosmetics',
+                price: '30',
+                currency: 'ج.م',
+                image: 'Images/سويت الاميرات الدلكة السوداني.jpeg',
+                description: 'يعمل علي :ـ تأخير وتقليل نمو الشعر ويضعف البصيلات مع الاستخدام المنتظم لها  وايضا تقوم بأزالة الجلد الميت والشوائب وتفتيح البشرة وخاصة ف المناطق الحساسة  يقوم بترطيب البشرة وتنعيمها زتهدائة اي تهيج بعد ازالة الشعر لحتوائها علي زيت السعد وزبدة الشيا🤍'
+            },
+            {
+                id: 'C061',
+                name: '  سويت كوكو واكس   ',
+                category: 'cosmetics',
+                price: '25',
+                currency: 'ج.م',
+                image: 'Images/سويت كوكو.jpeg',
+                description: 'عجينه سويت كوكو دي الحل اللي من الآخر الحل النهائي لإزاله الشعر بدون الم  للوجه والجسم و البكيني عشان متحسيش باي الم نهااااائي'
+            },
+            {
+                id: 'C062',
+                name: '  شمع كوكو واكس   ',
+                category: 'cosmetics',
+                price: '45',
+                currency: 'ج.م',
+                image: 'Images/شمع كوكو واكس.jpeg',
+                description: 'شمع كوكو واكس شمع ازاله الشعر الاصدار الجديد ازالة الشعر الزائد بدون الم تاخر نمو الشعر مع الاستعمال تقلل كثافة الشعر ازالة الخلايا الميته وتفتيح البشره تجديد البشره وكله بسعر حلو جدا'
+            },
+            {
+                id: 'C063',
+                name: '  طمي مغربي التيجاني   ',
+                category: 'cosmetics',
+                price: '25',
+                currency: 'ج.م',
+                image: 'Images/طمي مغربي.jpeg',
+                description: 'طمى مغربى التيجانى للوجه والجسم  روتين دائم لبشره مشدوده وناعمه وخاصة للناس اللى بيعانوا من جلد الوزه وكمان الناس اللى بتعانى من بثور كتير فوشهم'
+            },
+            {
+                id: 'C064',
+                name: ' صنفرة اسكراب استيفز   ',
+                category: 'cosmetics',
+                price: '25',
+                currency: 'ج.م',
+                image: 'Images/صنفرة سكراب ستيفز.jpeg',
+                description: '  اقوي اسكرب أمريكي لتقشير وتنظيف البشره وازالة الجلد الميت وتفتيح البشره مع الاستخدام سكرب سانت.ستيفز بالمشمش من البراند الاول فأمريكا  بينضف البشره وبيديها نضاره وبيخليها منورة فعلااا'
+            },
+             {
+                id: 'C065',
+                name: '  كريم صنفرة ستاركي ',
+                category: 'cosmetics',
+                price: '25',
+                currency: 'ج.م',
+                image: 'Images/Starky.jpeg',
+                description: 'كريم صنفرة ستاركي يعمل على  نظافة البشرة من البقع السوداء والنمش  ترك البشرة نظيفة ونضرة يستخدم مع جميع انواع البشرة ( الدهنية - العادية - الحساسة )😍'
+            },
+             {
+                id: 'C066',
+                name: '  مقشر النيلة الزرقا ',
+                category: 'cosmetics',
+                price: '20',
+                currency: 'ج.م',
+                image: 'Images/مقشر النيلة الزرقا.jpeg',
+                description: 'النيلة الزرقاء بتفتح البشرة جداااا و بتتخلص من أثار الشمس وبتلاحظى الفرق من أول استعمال‌ و بتشيل الترهلات الجلدية وبتشد البشرة و بتتخلص تدريجيا من التجاعيد والخطوط الرفيعة‌ و بتتخلص من الكلف والرؤوس السوداء والدهون الزائدة لانها بتنظف البشرة بعمق ومن الداخل ‌وبتدي البشرة ريحة جذابة ونعومة مخملية'
+            },
+            {
+                id: 'C067',
+                name: '  شيت مسك بوبانا ',
+                category: 'cosmetics',
+                price: '30',
+                currency: 'ج.م',
+                image: 'Images/شيت مسك بوبانا.jpeg',
+                description: 'لو عايزة عناية سريعة ونتيجة تلاحظيها من أول استخدام… يبقى بوبانا اختيار ممتاز وسعره بسيط جدا مقابل نتيجته التحفه👌'
+            },
+            {
+                id: 'C068',
+                name: '  شيت مسك كوري Trust',
+                category: 'cosmetics',
+                price: '10',
+                currency: 'ج.م',
+                image: 'Images/شيت مسك كوري.jpeg',
+                description: 'تركيبة غنية جدا تعمل علي شد البشرة وتوحيد لون البشرة  و ازالة البقع و يرطب و يهدئ البشرة، ينشط البشرة المتعبة و يمنحها النعومة و الترطيب اللازم طوال اليوم و يمنحك بشرة منتعشة و أكثر راحة، يهدئ البشرة المتحسسة والمتهي'
+            },
+            {
+                id: 'C069',
+                name: '   كبسولات فيتامين E للبشرة ',
+                category: 'cosmetics',
+                price: '5 قطع ب 10  ',
+                currency: 'ج.م',
+                image: 'Images/كبسولات فيتامين E.jpeg',
+                description: 'فوائدها غنية عن التعريف تفتح لون البشرة  وفعاله لتجديد خلايا محيط العين  ولازالة التجاعيد و منفخه للخدود و توحيد لون البشرة  والتخلص من الهالات السوداء تحت العين '
+            },
+            {
+                id: 'C070',
+                name: ' كبسولات ماسك ',
+                category: 'cosmetics',
+                price: ' القطعة 2 ',
+                currency: 'ج.م',
+                image: 'Images/كبسولات ماسك.jpeg',
+                description: 'اعملي اي مسك سايل وحطي في كبسوله الشيت حجمها هيكبر سيبي الماسك ع وشك ٢٠ دقيقه وتشيلي وتعملي مساج لوشك بتدهني علىي البشره امبول الكولاجين وتحطي الماسك وبعد كده كبسوله فيتامين E تقدري تحطيها في لبن او عصير خيار او ميه ورد وكبسولات فيتامين e او اي نوع بتفضليه مسك قناع'
+            },
+            {
+                id: 'C071',
+                name: '  كريم زبدة الشيا  ',
+                category: 'cosmetics',
+                price: '45',
+                currency: 'ج.م',
+                image: 'Images/كريم زبدة الشيا للشعر.jpeg',
+                description: 'تركيز قوى من زبدة الشيا الغاني الاصلى قاعده كريمى فاخره من خصائص زبده الشيا الاصليه ترطيب فائق للشعر التالف والمجهد والمتضرر وتكون غلاف للشعر يحميه من حرارة الشمس ويحمى الشعر من التقصف والهيشان'
+            },
+
+            {
+                id: 'C072',
+                name: ' جل كعب الغزال ',
+                category: 'cosmetics',
+                price: '20',
+                currency: 'ج.م',
+                image: 'Images/جل كعب الغزال.jpeg',
+                description: 'يعالج التشققات في القدم تنعيم القدمين و ترطيب الكعبين ومنع تشقّقهما و إعطاءأسفل القدمين اللون الوردي.'
+            },
+            {
+                id: 'C073',
+                name: ' بيبي لايس ميني',
+                category: 'cosmetics',
+                price: '60',
+                currency: 'ج.م',
+                image: 'Images/بيبي لايس ميني.jpeg',
+                description: 'تتيح لك مكواة فرد الشعر الاستمتاع بشعرك بسهولة دون تعب. لا تقلق بشأن الوقت لأن مكواة التجعيد المنفوشة صغيرة الحجم، لا يوجد مكان للتخزين وأيضًا مع وعاءين بلاستيكيين لتبريدها. بتصميم ذي وزن خفيف، فيمكنك أخذها معك إلى أي مكان'
+            },
+            {
+                id: 'C074',
+                name: '   مجموعة التجاني 6*1 ',
+                category: 'cosmetics',
+                price: '130',
+                currency: 'ج.م',
+                image: 'Images/مجموعة التجاني6 1.jpeg',
+                description: ' ليفه مغربيه أصليه  وصابون مغربى التيجانى  وطمى مغربى التيجانى وتبريمه مغربيه وحنه بيضا و نيله زرقاء ....كل ده فى علبه واحده 🥰🤩'
+            },
+            {
+                id: 'C075',
+                name: '  شفرات تنكل',
+                category: 'cosmetics',
+                price: '10',
+                currency: 'ج.م',
+                image: 'Images/شفرات تنكل للوجه.jpeg',
+                description: 'خلي بشرتك بتلمع لاول مره مع شفرات ازاله شعر الوجه  مناسب لاصحاب البشره الحساسه الغير قادرين علي ازاله شعر الوجه بالسويت او الواكس او الوسائل الاخري .. آمن جداااا وبتزيل الجلد الميت و تعمل صنفره للوش وبتفتح لون البشره وبتشيل الروؤس البيضا و السودا بامن  ولا يسبب الالم  وايضا تزيل وبره الشعر والجلد الميت  وبتقلل نمو الشعر بشكل ملحوظ مع الانتظام عليها'
+            },
+             {
+                id: 'C076',
+                name: '    شفرات كوين ',
+                category: 'cosmetics',
+                price: '25',
+                currency: 'ج.م',
+                image: 'Images/شفرات كوين.jpg',
+                description: 'علشان البنوتات اللى بشرتهم حساسه من الوسائل الاخرى🙈 وكمان لو عندك معاد ومتاخرة مخصصه للسيدات لانها مش بتسود الجلد ومش بتحسى بأى الم ومش بتطلع الشعر خشن ولا كثيف وكمان سهله وروعه للأماكن الحساسة  كيس فى ٥ماكينات 👌 موفرة جدااا  وبتقعد معاكي اكتر من ٣ او ٤ شهور✅'
+            },
+             {
+                id: 'C078',
+                name: '  شفرات فلامنجو   ',
+                category: 'cosmetics',
+                price: '20',
+                currency: 'ج.م',
+                image: 'Images/شفرات فلامنجو.jpg',
+                description: 'شفرات الوجه فلامنجو 💓💓لإزاله زغب الوجه و الجسم الشعر الوبري  امنه و لا تسبب الجروح و بتزيل بدون الم  وبتعمل تقشير الطبقه الخارجيه البشره فتبقي ناعمه جدا خصوصا قبل الميكب 💓 بتسخدميها مره واحده في الشهر تقريباً  و احيانا مره كل شهرين💓'
+            },
+            {
+                id: 'C076',
+                name: '   ابرة البثور',
+                category: 'cosmetics',
+                price: '5',
+                currency: 'ج.م',
+                image: 'Images/ابرة البثور.jpeg',
+                description: 'عندك بثور سوداء مش عارفه تتخلصى منها ولا بالمسكات ولا بالبخار جبتلك الحل خلاص ابر البثور السوداء هتتخلصى منهم بسهوله جدا من ناحيه مدببه زى الابر العاديه ومن ناحيه حلقه علشان بعد ماتبرزى الرؤوس السوداء الناحيه الحلقه هطلعهم بسهوله '
+            },
+            {
+                id: 'C077',
+                name: '  موس حكاكة قدم ',
+                category: 'cosmetics',
+                price: '35',
+                currency: 'ج.م',
+                image: 'Images/موس حكاكة القدم.jpeg',
+                description: 'موس حكاكه القدم  لعلاج التشققات و نعومه القدمين ⚙️إزالة الجلد الميت من القدمين— شفره موس للقدم🦶🏻🦶🏻تستخدم بعد وضع القدم  في الماء  وملح لمده نص ساعه وبعدها  تستعمل ،، لتجعل قدمك ناعم مع حجر قدم استانلس وشفرات غيار'
+            },
+            {
+                id: 'C078',
+                name: '  مبشرة القدم المعدن ',
+                category: 'cosmetics',
+                price: '30',
+                currency: 'ج.م',
+                image: 'Images/مبشرة القدم المعدن.jpeg',
+                description: 'المبشرة مصنوعة من جوده عاليه مبشره خشنه لإزالة الجلد الميت صنفره لتنعيم القدم '
+            },
+            {
+                id: 'C079',
+                name: '  مبرد اظافر',
+                category: 'cosmetics',
+                price: '15',
+                currency: 'ج.م',
+                image: 'Images/مبرد اظافر.jpeg',
+                description: 'طرفين طرف مبرد وطرف أداة لتقليم الجلد المحيط بالأظافر تتميز بأسطح مطلية بالنيكل لتنعيم الأظافر ومقابض مريحة. '
+            },
+            {
+                id: 'C080',
+                name: '  ليفة مغربية ',
+                category: 'cosmetics',
+                price: '15',
+                currency: 'ج.م',
+                image: 'Images/ليفة مغريبة.jpeg',
+                description: 'تعتبر الليفة المغربية الاصليه أهم خطوة في الحمام المغربي فهي معروفة بفوائدها العلاجية و من خواصها التخلص من كافة الخلايا الميتة والجافة في البشرة، كما أنها تعمل على تنشيط الدورة الدموية وتفتيح المسام'
+            },
+            {
+                id: 'C081',
+                name: '  شاور جل ماركات بروائح البرفانات ',
+                category: 'cosmetics',
+                price: '70',
+                currency: 'ج.م',
+                image: 'Images/شاور جل ماركات بروائح البرفانات.jpeg',
+                description: 'مش هيخليكي تحتاجي مخمريه أو برفان بعد الشاور لأن روايحه كل روايح البرفان اللي كلنا بنحبها وبتثبت علي الجسم فتره طويله حجمه كبير جدا مش بيخلص 1000ml'
+            },
+             {
+                id: 'C082',
+                name: ' طقم الماسكات ',
+                category: 'cosmetics',
+                price: '20',
+                currency: 'ج.م',
+                image: 'Images/طبق الماسكات.jpeg',
+                description: 'من أكثر الحاجات اللي مهم تكون موجودة عندك خصوصا البنات اللي بتحب تهتم بنفسها وتعمل ماسكات طول الوقت... السيت عبارة عن 6 قطع  و 3 معالق صغيرة عشان تحطي بيها المكونات و طبق بوله غويطه عشان تحطي فيه الماسك وتغسليه بسهولة  و معلقة عشان تقلبي بيها الماسك و فرشاة عشان تحطي الماسك ع بشرتك '
+            },
+             {
+                id: 'C083',
+                name: ' طقم باديكير 3 قطع ',
+                category: 'cosmetics',
+                price: '25',
+                currency: 'ج.م',
+                image: 'Images/طقم باديكير .jpeg',
+                description: 'طقم باديكير 3 قطع ❤️🌸 💅💅 فرشه تنظيف الاظافر ومبرد  ومقص لكل عروسه بتحب تعمل باديكير لنفسها😍 عشان تريحى نفسك ع الآخر ماتريال عالى جداا'
+                
+            },
+             {
+                id: 'C084',
+                name: ' املاح الباديكير',
+                category: 'cosmetics',
+                price: '15',
+                currency: 'ج.م',
+                image: 'Images/املاح الباديكير.jpeg',
+                description: 'املاح الباديكير  بريتي كوين رجلك بقالها كم سنه معاكى كفايه عليها كدا كتر خيرها مين عااااوزة رجل جديده رجل بتاعت مزز كدا  بدل الرجل الى اتبهدلت بقالها سنين تشققات واسمرار وحتى لو فااتحه العقل فالصوابع غامقه دا غير تعويرات الشوز و الخبطات😒😒'
+            },
+             
+             
+               
+           
+
+
+
+
+            // العطور
+            {
+                id: 'P001',
+                name: 'برفان بكرات روج ',
+                category: 'perfumes',
+                price: '160',
+                currency: 'ج.م',
+                image: 'Images/برفان بكرات روج.jpg',
+                description: '" بكرات روج " ..  البرفيوم دا مجرررررم 😂♥️يهبل بجد بعششششششقه  دا بقي ملك الفوحان حرفياااا '
+            },
+            {
+                id: 'P002',
+                name: 'برفان سوفاج ',
+                category: 'perfumes',
+                price: '160',
+                currency: 'ج.م',
+                image: 'https://cdn.salla.sa/zKOpE/DntUHjIyXcFAnHsTFDpEDPhEUXGPdUGCxYfjnFsZ.jpg',
+                description: 'عطر سوفاج من ديور (Sauvage Dior) من أشهر العطور الرجالية في العالم، ويتميز برائحة تجمع بين الانتعاش والجاذبية. يتوفر بتركيزات مختلفة (تواليت، بارفان، وإليكسير)'
+            },{
+                id: 'P003',
+                name: 'مجموعة برفانات Me',
+                category: 'perfumes',
+                price: '20',
+                currency: 'ج.م',
+                image: 'Images/مجموعة برفانات Me.jpeg',
+                description: 'برفان اطفال بدون كحول ولادي  ورجالي وحريمي وبناتي بروايح مختلفة... يستاهل ويستحق التجربة 😊😊كل روايحه جميله جميله '
+            },
+             {
+                id: 'P004',
+                name: 'برفان بلية',
+                category: 'perfumes',
+                price: '25',
+                currency: 'ج.م',
+                image: 'Images/برفان بلية.jpeg',
+                description: ' من اجمل العطور العملية الي ممكن تستخدموها متوفر حريمي ورجالي عطر يدوم ويوفر'
+            },
+             {
+                id: 'P005',
+                name: 'بادي سبلاش مزايا ',
+                category: 'perfumes',
+                price: '25',
+                currency: 'ج.م',
+                image: 'Images/بادي سبلاش ماركات.jpeg',
+                description: 'بوكس اسبلاش mazaya مزايا حريمي  جودة مميزة جدا اكتر اسبلاش هتلاقي بيثبت معاكي احلي بادي اسبلاش للعرايس  ريحتهم فظيعه بجد وثابتين جدا كأنه برفيوم مش اسبلاش ..'
+            },
+             {
+                id: 'P006',
+                name: 'بادي سبلاش لطافة',
+                category: 'perfumes',
+                price: '55',
+                currency: 'ج.م',
+                image: 'Images/بادي سبلاش لطافة.jpeg',
+                description: 'بادى اسبلاش من أشهر ماركات لطافه ❤️بادي اسبلاش بجد وهم  ثابت معاك طول اليوم 💞💞💞الروائح المميزة جدا  💃💃حلو اوووي😘ده غير أنه موجود بأحلى عطور لطافه إللي محدش بيختلف عليها حريمي و رجالي شكلها شيك وريحتها مغريه جدددا ريحتها وهممم السنين ❤️'
+            },
+             {
+                id: 'P007',
+                name: 'مجموعة مسك الطهارة دون ',
+                category: 'perfumes',
+                price: '55',
+                currency: 'ج.م',
+                image: 'Images/مجموعة مسك الطهارة دون.jpeg',
+                description: 'مجموعه مسك الطهاره دون الاصلي المكون من مسك دون+ صابونه دون+ كريم دون هيناسبك جدا لو متجوزه او هتتجوزي قريب '
+            },
+            {
+                id: 'P008',
+                name: 'مسك الطهارة الاصلي',
+                category: 'perfumes',
+                price: '25',
+                currency: 'ج.م',
+                image: 'Images/مسك الطهارة.jpeg',
+                description: 'سائل تقيل ومركز جداااااا نقطه صغيره هتعطر المكان بريحه حلوه وثابته وممكن يتحط على الهدوم نفسها هيغطى على اى ريحه تانيه'
+            },
+             {
+                id: 'P009',
+                name: 'مزيل عرق العود الملكي الاصلي',
+                category: 'perfumes',
+                price: '35',
+                currency: 'ج.م',
+                image: 'https://i0.wp.com/fathalla.com/wp-content/uploads/2024/08/%D9%83%D8%B1%D9%8A%D9%85-%D9%85%D8%B2%D9%8A%D9%84-%D8%B9%D8%B1%D9%82-%D8%A7%D9%84%D8%B9%D9%88%D8%AF-%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%89.png?fit=600%2C503&ssl=1',
+                description: 'مزيل عرق العود الملكي اللي جنن البنات بجد 😍😍😍 مزيل عرق و مانع ظهور الشعر و مبيض في نفس الوقت و الريحه ثابته جدا تجنن بصراحه الكريم ده حل المشكله مش بس كده الكريم بيمنع العرق .. بيعطر لانه بريحه المسك و بيقلل ظهور الشعر مع الانتظام'
+            },
+          //{
+               // id: 'P010',
+               // name: 'مخمرية Body',
+                //category: 'perfumes',
+                //price: '30',
+                //currency: 'ج.م',
+                //image: 'Images/مخمرية Body.jpeg',
+                //description: 'مخمريه ♥️ BODYمعطرة للشعر و الجسم 💕من شركه First cosmetics ثباتها روووووووعه 🎊 🎊 خفيفه اوى على البشرة شبه السيرم'
+           // },
+             {
+                id: 'P011',
+                name: 'مخمرية Dr.Asser',
+                category: 'perfumes',
+                price: '20',
+                currency: 'ج.م',
+                image: 'Images/مخمرية DrAsser.jpeg',
+                description: 'مخمرية اسر بيرفيوم  الاورجانيك 💃 اول مخمريه سوفت سريعه الامتصاص مع ترطيب رهيب للبشره والجسم جميله لدرجة فوووووووق الوصف انتو مش متخيلين   ريحتها بتفضل ف الجسم 💖منعشة جدا جداا'
+            },
+             {
+                id: 'P012',
+                name: 'بادي لوشن  تشيز كيك',
+                category: 'perfumes',
+                price: '35',
+                currency: 'ج.م',
+                image: 'Images/بادي لوشن  تشيز كيك.jpg',
+                description: 'لوشن تشيز كيك ترطيب عالي وريحته رهيبة بجد ♥️🦩يلااااا حلويات تركيا وصلت 👏مينفعش ميبقاش عند العرايس  اي حد بيشمك بيبقي عاوز ياكلك 😂♥️حته صغيره منه بتفرد جامد اوي كمان برطب بيه كف ايدي نفسه بعد المواعين بيرطبها ويخليها ناعمه وبتلمع'
+            },
+             {
+                id: 'P013',
+                name: 'بخور الاماراتي',
+                category: 'perfumes',
+                price: '25',
+                currency: 'ج.م',
+                image: 'Images/بخور الاماراتي.jpeg',
+                description: 'البخور دا قطع عليها مسك ابيض بودره بيقلب ريحة  معمول الإمارات بخور شرقى رائع من الامارات برائحة الم حد سك الابيض يعطى رائحة تدوم طوال اليوم ويشعرك برائحة نفسية جميلة طوال فترة تواجدك بالمنزل '
+            },
+           
+
+            // الاكسسوارات
+            {
+                id: 'A001',
+                name: 'شنط ميكب ',
+                category: 'accessories',
+                price: '5',
+                currency: 'ج.م',
+                image: 'Images/شنط ميكب.jpeg',
+                description: 'شنط الميك اب العمليه جدا  خامه تحفه 😘❤️💋عمليه جدا تقدري تلمي  فيها حاجاتك كلها 🌷 واي ميك اب عندك مرمي عالتسريحه تقدري تلمي فيها أي برفيومز خاصه  بيكي وسوسته محكمه الغلق.'
+            },
+            {
+                id: 'A002',
+                name: '   توك فراشة',
+                category: 'accessories',
+                price: '25',
+                currency: 'ج.م',
+                image: 'Images/توكة فراشة.jpeg',
+                description: 'فراشه 🥺🦋توك قفاش للشعر رقيق جدا متوفر منها الوان كتير🦋🦋🦋🦋🦋🦋🦋🦋🦋 توك فراشه ❤️❤️❤️ 🦋🦋شكلها حلو قوووووي ❤️🤗 🦋توك يعني فراشات🦋 وفراشات يعني كيوت💙🦋 .'
+            },
+            {
+                id: 'A003',
+                name: 'توك قفاش وردة',
+                category: 'accessories',
+                price: '10',
+                currency: 'ج.م',
+                image: 'Images/توك قفاش وردة.jpeg',
+                description: 'توكه قفاش وردة 🌸التوكه اللي عامله قلبان ( توكه قفاش ورده 🌸) متوفره بألوان تجنن 🔥الـدلـع_كـلـه_عـنـدنـا 💃يا جماعه اي حكايه التوكه دي .'
+            },
+            {
+                id: 'A004',
+                name: '   استك شعر الوان',
+                category: 'accessories',
+                price: '15',
+                currency: 'ج.م',
+                image: 'Images/استك شعر الوان.jpeg',
+                description: '  أستك شعر ألوان - أنبوبة بلاستيك اكتر من 100 استك الحجم الكبير ❤️❤️      .'
+            },
+            {
+                id: 'A005',
+                name: '  باكيت توك الوان ',
+                category: 'accessories',
+                price: '20',
+                currency: 'ج.م',
+                image: 'Images/باكيت توك الوان .jpeg',
+                description: 'عرض قمر اوووووي اوووووي 🥰كيس توك استك الوان مختلفة وجميلة 💃 خفيفة على الشعر ومش بيشده والسعر  حكاية .'
+            },
+            {
+                id: 'A006',
+                name: '  توكة شي ان الوردة ',
+                category: 'accessories',
+                price: '25',
+                currency: 'ج.م',
+                image: 'Images/توكة قفاش وردة.jpeg',
+                description: 'توكة شي ان التريند 🌸🩷💃توكه قفاش وردة 🌸🌸وصل فوررررررى تريند_الموسم 👏💃التوكه اللي عامله قلبان ( توكه قفاش ورده 🌸) متوفره بألوان تجنن 🔥.'
+            },
+            {
+                id: 'A007',
+                name: 'لزق طرحة دبل فيس',
+                category: 'accessories',
+                price: '15',
+                currency: 'ج.م',
+                image: 'Images/لزق طرحو دبل فيس.jpeg',
+                description: 'لزق دبل فيس للطرح🤩انسي بقي ان طرحتك تبوظ بسبب دبوس☺️تحفة بجد وبيثبت الطرحة ويخليها متتحركش طول اليوم🥰دا غير انة بيحافظ ع الطرح من التخريم اللي بيعملة الدبوس.'
+            },
+            {
+                id: 'A008',
+                name: 'اكسسوارات طرح كيس 5 قطع',
+                category: 'accessories',
+                price: '10',
+                currency: 'ج.م',
+                image: 'Images/اكسسورات للطرح.jpeg',
+                description: ' اللمسة الصغيرة اللي بتفرق في شياكتك 👌💖من بروشات أنيقة، دبابيس لامعة، و حلقات طرح عملية تخلي كل لفة طرحه ليها طابع خاص ومميز✨🧕خلي ستايلك دايمًا متجدد وأنيق مع تشكيلتنا من إكسسوارات الطرح اللي بتجمع بين البساطة والفخامة .'
+            },
+            {
+                id: 'A009',
+                name: 'ضوافر شي ان ',
+                category: 'accessories',
+                price: '15',
+                currency: 'ج.م',
+                image: 'Images/ضوافر شي ان .jpeg',
+                description: ' شريط ضوافر شي ان بتتخطف حرفيا من جمالها 💕 كواليتي خطيرة وشكلها طبيعي جدا  🐼❤️       .'
+            },
+            {
+                id: 'A010',
+                name: 'اظافر رسومات واسترس ',
+                category: 'accessories',
+                price: '25',
+                currency: 'ج.م',
+                image: 'Images/اظافر رسومات واسترس.jpeg',
+                description: ' احلي واجمد كولكشن اظافر♥️♥️♥️♥️😍ضوافر رسومات واسترس 😍.'
+            },
+            {
+                id: 'A011',
+                name: 'اظافر اطفال ',
+                category: 'accessories',
+                price: '15',
+                currency: 'ج.م',
+                image: 'Images/اظافر اطفال.jpeg',
+                description: 'اظافر اطفال بالوان مميزة 😘🥰🥰😍تقدري تدلعى بنوتك 💅💅 اظافر اطفال 👼🏼💖قمررر للبنوتات اللي بيحبو يدلعو نفسهم🙈🫣😍❤️كل الاشكال كيوووت جدااا🩵🩷متاح جميع الالوان.'
+            },
+            {
+                id: 'A012',
+                name: ' حلق استانلس',
+                category: 'accessories',
+                price: '25',
+                currency: 'ج.م',
+                image: 'Images/حلقان استانلس.jpeg',
+                description: 'اللى باعت حلقها الدهب متقلقش ، حلق تكه استانلس ستيل بيور 🔥✨⚡♥️♥️♥️♥️.'
+            },
+            {
+                id: 'A013',
+                name: 'طقم برسينج ',
+                category: 'accessories',
+                price: '20',
+                currency: 'ج.م',
+                image: 'Images/طقم برسينج.jpeg',
+                description: ''
+            },
+            {
+                id: 'A014',
+                name: 'بنس شعر',
+                category: 'accessories',
+                price: '10',
+                currency: 'ج.م',
+                image: 'Images/بنسات شعر.jpeg',
+                description: 'علبة بنس شعر كيوتة ❤️❤️❤️للبنانيت عايزين ندلعهم طبعا الكل لازم يدلع معانا .'
+            },
+            {
+                id: 'A015',
+                name: 'فرشة مساج للشعر ',
+                category: 'accessories',
+                price: '20',
+                currency: 'ج.م',
+                image: 'Images/فرشة مساج للشعر.jpeg',
+                description: 'فرشة شعر سليكون المستورده وصلت من تااني 🌸🩷 خامة عاليه جدا وبتسلك الشعر بسهوله من غير ما يتقطع و تنفع للأطفال جدااا لأنها امنه علي فروة الراس 👶👧فرشه سيليكون للشعر ممتازه ليس لها عمر وتستعمل لفك التشابك ولتجديد الدورة الدمويه و تقويه فروه الراس و تنشيطها لمنع التساقط و القشره و تستعمل أيضا لتدليك '
+            },
+            {
+                id: 'A016',
+                name: 'هواية يد دانتيل ',
+                category: 'accessories',
+                price: '25',
+                currency: 'ج.م',
+                image: 'Images/مروحة.jpeg',
+                description: 'عشان الصيف والحر جبنالكم هوايه أو مروحه دانتيل يد 🪭🪭♥️هوايات ترطب ؏ قلبك في الحر 🍉🍒🍓تحفه جدااا هتاخديها ف شنطتك وفي اي مكان'
+            },
+            {
+                id: 'A017',
+                name: ' كلينيج باد فرشة+ماسك  ',
+                category: 'accessories',
+                price: '20',
+                currency: 'ج.م',
+                image: 'Images/كلينيج باد+فرشة ماسك.jpeg',
+                description: 'كلينينج باد +فرشه ماسك الفرشه دي مكسره الدنيا ومبيعات عنب 😂😁فرشه ماسكات2*1 المستوردة فرشه تنظيف البشره ❤️❤️🖤 فرشاة الماسك سيليكون اللي اتسألنا عليها كثير جدا 👈🏻 فرشاه سيليكون عشان تعرفي تخلطي وتحطي بيها الماسك ع وجهك.'
+            },
+            {
+                 id: 'A018',
+                name: ' زياته بالمشط ',
+                category: 'accessories',
+                price: '20',
+                currency: 'ج.م',
+                image: 'Images/زياته بالمشط.jpeg',
+                description: 'زياته بالمشط 🚨زجاجه بمشط للزيت والصبغه الشعر بخزان 🔥بتحطى الزيت ف الانبوبه وبعد كده بتسرحى الشعر بالمشط اللى ف الامبوبه بدل دهان الزيت بالأيد '
+            },
+             {
+                id: 'A019',
+                name: ' فرشة فك التشابك ',
+                category: 'accessories',
+                price: '35',
+                currency: 'ج.م',
+                image: 'Images/فرشة فك التشابك.jpeg',
+                description: 'أفضل إختراع لتسريح الشعر من اللعبكة والعقد😂  سنون مرنة  وإنسيابية  بتدخل جوه شعرك بسهولة ولا تسبب أي ألم وبتساعدك علي حماية شعرك وليها فوايد كتييير غير انها فرشه تحفه بصراحه '
+            },
+           
+        ];
+
+        // DOM Elements
+        const productsGrid = document.getElementById('products-grid');
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const searchInput = document.getElementById('search-input');
+        let currentCategory = 'all';
+
+        // Toggle Mobile Menu
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Generate WhatsApp Link based on product
+        function generateWhatsAppLink(product) {
+            const message = `مرحباً دكان هيام، أريد طلب هذا المنتج:
+📦 *اسم المنتج:* ${product.name}
+💰 *السعر:* ${product.price} ${product.currency}
+🔖 
+
+هل هو متوفر؟`;
+
+            // Encode the message for URL
+            const encodedMessage = encodeURIComponent(message);
+            return `https://wa.me/${STORE_WHATSAPP_NUMBER}?text=${encodedMessage}`;
+        }
+
+
+        // Render Products
+        
+
+        function renderProducts(category = 'all', searchTerm = '') {
+            productsGrid.innerHTML = '';
+
+            // فلترة بالقسم أولاً
+            let filteredProducts = category === 'all'
+                ? products
+                : products.filter(p => p.category === category);
+
+            // ثم فلترة بنتائج البحث
+            if (searchTerm.trim() !== '') {
+                filteredProducts = filteredProducts.filter(p =>
+                    p.name.includes(searchTerm) || p.description.includes(searchTerm)
+                );
+            }
+
+            if (filteredProducts.length === 0) {
+                productsGrid.innerHTML = `<div class="col-span-full text-center py-10">
+            <i class="fa-solid fa-box-open text-4xl text-gray-300 mb-4"></i>
+            <p class="text-gray-500 text-lg">لم نتمكن من العثور على منتجات مطابقة لبحثك.</p>
+        </div>`;
+                return;
+            }
+
+            // عرض المنتجات (نفس كود العرض القديم)
+            filteredProducts.forEach(product => {
+                const waLink = generateWhatsAppLink(product);
+                const cardHTML = `
+            <div class="product-card bg-white rounded-2xl overflow-hidden border border-gray-100 flex flex-col h-full">
+                <div class="relative overflow-hidden group">
+                    <img src="${product.image}" alt="${product.name}" class="w-80 h-80 mx-auto object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-sm font-bold text-primary shadow-sm">
+                        ${product.price} ${product.currency}
+                    </div>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">${product.name}</h3>
+                    <p class="text-gray-500 text-sm mb-6 flex-grow leading-relaxed">${product.description}</p>
+                    <a href="${waLink}" target="_blank" class="w-full mt-auto bg-whatsapp hover:bg-green-600 text-white font-bold py-3 px-4 rounded-xl flex items-center justify-center gap-2 transition duration-300 shadow-md shadow-green-200">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                        اطلب عبر واتساب
+                    </a>
+                </div>
+            </div>
+        `;
+                productsGrid.innerHTML += cardHTML;
+            });
+        }
+
+
+
+        // Filter Logic
+        filterBtns.forEach(btn => {
+
+            btn.addEventListener('click', (e) => {
+                // Remove active class from all
+                filterBtns.forEach(b => b.classList.remove('active'));
+                // Add active class to clicked
+                e.target.classList.add('active');
+
+                // Render based on filter
+                const filterValue = e.target.getAttribute('data-filter');
+                renderProducts(filterValue);
+            });
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    e.target.classList.add('active');
+
+                    currentCategory = e.target.getAttribute('data-filter');
+                    renderProducts(currentCategory, searchInput ? searchInput.value : '');
+                });
+            });
+        });
+        // تشغيل البحث عند الكتابة
+        searchInput.addEventListener('input', (e) => {
+            const searchTerm = e.target.value;
+            renderProducts(currentCategory, searchTerm);
+        });
+
+        // Initialize App
+        document.addEventListener('DOMContentLoaded', () => {
+            renderProducts('all');
+        });
+
+    </script>
+</body>
+
+</html>
